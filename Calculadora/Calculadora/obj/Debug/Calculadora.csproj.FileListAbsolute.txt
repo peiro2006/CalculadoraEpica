@@ -1,0 +1,15 @@
+C:\Users\Win11\source\repos\Calculadora\Calculadora\bin\Debug\Calculadora.exe.config
+C:\Users\Win11\source\repos\Calculadora\Calculadora\bin\Debug\Calculadora.exe
+C:\Users\Win11\source\repos\Calculadora\Calculadora\bin\Debug\Calculadora.pdb
+C:\Users\Win11\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.AssemblyReference.cache
+C:\Users\Win11\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.Properties.Resources.resources
+C:\Users\Win11\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.GenerateResource.cache
+C:\Users\Win11\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\Win11\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.exe
+C:\Users\Win11\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.pdb
+C:\Users\Win11\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.exe.config
+C:\Users\Win11\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.Form1.resources
+C:\Users\Win11\source\repos\Calculadora\Calculadora\bin\Debug\Calculadora.exe.manifest
+C:\Users\Win11\source\repos\Calculadora\Calculadora\bin\Debug\Calculadora.application
+C:\Users\Win11\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.exe.manifest
+C:\Users\Win11\source\repos\Calculadora\Calculadora\obj\Debug\Calculadora.application
